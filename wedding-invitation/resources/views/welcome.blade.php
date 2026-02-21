@@ -4,9 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NikahDigital - Jasa Undangan Pernikahan Online Elegan</title>
+    
+    {{-- Memanggil Asset melalui Vite --}}
     @vite(['resources/css/app.css', 'resources/js/app.js'])
+    
     <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    
     <style>
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
         .font-serif { font-family: 'Playfair Display', serif; }
@@ -23,7 +27,8 @@
     <nav class="fixed w-full z-50 bg-white/70 backdrop-blur-md border-b border-rose-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-20 items-center">
-                <div class="flex items-center gap-3 group cursor-pointer">
+                {{-- Logo --}}
+                <div class="flex items-center gap-3 group cursor-pointer" onclick="window.location.href='/'">
                     <div class="relative">
                         <div class="w-10 h-10 border-2 border-wedding-pink rounded-full flex items-center justify-center group-hover:bg-wedding-pink transition-all duration-500">
                             <span class="text-wedding-pink-dark group-hover:text-white text-lg">✨</span>
@@ -38,11 +43,13 @@
                     </div>
                 </div>
 
-                <div class="hidden md:flex space-x-8 font-bold text-sm text-wedding-dark">
-                    <a href="#fitur" class="hover:text-wedding-pink transition pt-2">Fitur</a>
-                    <a href="#harga" class="hover:text-wedding-pink transition pt-2">Harga</a>
-                    <a href="#" class="text-slate-700 pt-2">Daftar</a>
-                    <a href="#" class="bg-wedding-pink text-white px-8 py-2.5 rounded-xl hover:bg-wedding-pink-dark transition shadow-lg shadow-rose-100">Masuk</a>
+                {{-- Nav Links --}}
+                <div class="hidden md:flex space-x-8 font-bold text-sm text-wedding-dark items-center">
+                    <a href="#fitur" class="hover:text-wedding-pink transition">Fitur</a>
+                    <a href="#harga" class="hover:text-wedding-pink transition">Harga</a>
+                    {{-- DIUBAH: Mengarah ke /register --}}
+                    <a href="/register" class="text-slate-700 hover:text-wedding-pink transition">Daftar</a>
+                    <a href="/login" class="bg-wedding-pink text-white px-8 py-2.5 rounded-xl hover:bg-wedding-pink-dark transition shadow-lg shadow-rose-100">Masuk</a>
                 </div>
             </div>
         </div>
@@ -64,7 +71,8 @@
                     One stop solution your wedding buddy! Solusi pernikahanmu jadi lebih modern, efisien, dan berkesan romantis.
                 </p>
                 <div class="flex flex-col sm:flex-row gap-4 pt-4">
-                    <a href="#harga" class="px-10 py-4 bg-wedding-pink text-white rounded-2xl font-bold text-lg hover:scale-105 transition-all shadow-xl shadow-rose-200 text-center">Buat Sekarang Gratis!</a>
+                    {{-- DIUBAH: Mengarah ke /register --}}
+                    <a href="/register" class="px-10 py-4 bg-wedding-pink text-white rounded-2xl font-bold text-lg hover:scale-105 transition-all shadow-xl shadow-rose-200 text-center">Buat Sekarang Gratis!</a>
                     <a href="#demo" class="px-10 py-4 bg-white border-2 border-slate-100 text-wedding-dark rounded-2xl font-bold text-lg hover:bg-slate-50 transition-all text-center">Lihat Demo</a>
                 </div>
             </div>
@@ -75,11 +83,7 @@
                 <div class="relative z-10 animate-float">
                     <div class="p-3 bg-slate-900 rounded-[3.5rem] shadow-[0_50px_100px_-20px_rgba(249,168,182,0.4)] border-4 border-slate-800 w-[300px] mx-auto">
                         <div class="bg-rose-50 rounded-[2.5rem] overflow-hidden aspect-[9/19] relative shadow-inner">
-                            
-                            <img src="{{ asset('images/galery3.jpg') }}" 
-                                 class="absolute inset-0 w-full h-full object-cover opacity-60" 
-                                 alt="Background Undangan">
-
+                            <img src="{{ asset('images/galery3.jpg') }}" class="absolute inset-0 w-full h-full object-cover opacity-60" alt="Background Undangan">
                             <div class="absolute inset-0 bg-gradient-to-b from-white/10 via-transparent to-black/20 z-10"></div>
 
                             <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center z-20">
@@ -168,7 +172,8 @@
                         <li class="flex items-center gap-2">🌸 Lokasi Google Maps</li>
                     </ul>
                     <div class="mt-auto">
-                        <button class="w-full py-4 rounded-2xl border-2 border-wedding-pink text-wedding-pink font-bold hover:bg-rose-50 transition">Pilih Paket</button>
+                        {{-- DIUBAH: Mengarah ke /register --}}
+                        <a href="/register" class="block w-full py-4 rounded-2xl border-2 border-wedding-pink text-wedding-pink text-center font-bold hover:bg-rose-50 transition">Pilih Paket</a>
                     </div>
                 </div>
 
@@ -188,7 +193,8 @@
                         <li class="flex items-center gap-2">💖 Lokasi Google Maps</li>
                     </ul>
                     <div class="mt-auto">
-                        <button class="w-full py-4 rounded-2xl bg-white text-wedding-pink font-extrabold hover:bg-slate-50 transition shadow-lg">Pilih Paket</button>
+                        {{-- DIUBAH: Mengarah ke /register --}}
+                        <a href="/register" class="block w-full py-4 rounded-2xl bg-white text-wedding-pink text-center font-extrabold hover:bg-slate-50 transition shadow-lg">Pilih Paket</a>
                     </div>
                 </div>
 
@@ -197,7 +203,7 @@
     </section>
 
     <footer class="py-12 bg-white border-t border-rose-100 text-center">
-        <p class="text-slate-400 font-medium">&copy; 2026 NikahDigital.</p>
+        <p class="text-slate-400 font-medium">&copy; 2026 NikahDigital. All rights reserved.</p>
     </footer>
 
 </body>
