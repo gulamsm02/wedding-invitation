@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+    /* Mendaftarkan gambar sebagai variabel latar belakang */
+    --background-image-hero: url('/images/hero.jpg');
+    
+    /* Kembalikan ke Warna Pink Pastel Elegan */
+    --color-wedding-pink: #F9A8B6;         /* Pink Utama */
+    --color-wedding-pink-dark: #E28695;    /* Pink Tua untuk Hover/Teks */
+    --color-wedding-light: #FDF2F4;        /* Background Pink Sangat Muda */
+    --color-wedding-dark: #3D4B61;         /* Warna Teks Slate Grey */
+}
